@@ -1,4 +1,4 @@
 
 ***
 
-**RGW IT SERVICES [rgwit.be](https://www.rgwit.be)**
+**RGW IT SERVICES [rgwit.be](https://rgwit.be)**
